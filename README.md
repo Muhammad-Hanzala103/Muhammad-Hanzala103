@@ -1,179 +1,208 @@
-<!-- Dynamic Animated Banner -->
 <p align="center">
-  <img src="./banner.svg" alt="Muhammad Hanzala - Cyberpunk Banner" width="100%" />
-</p>
-
-<!-- Typing SVG Subtitle -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&pause=1000&color=00E5FF&background=0D111700&center=true&vCenter=true&width=600&lines=System.out.println(%22Welcome%20to%20my%20domain!%22)%2B%22%E2%9A%A1%22;;%F0%9F%93%B1+Android+Developer+(Java+%2F+MVVM);;%F0%9F%8E%A8+Creative+Visual+Designer+%26+Editor;;%F0%9F%A4%96+Workflow+Automation+Architect" alt="Typing SVG" />
-</p>
-
-<!-- Visitor Counter & Badges -->
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Muhammad-Hanzala103?label=Followers&style=for-the-badge&color=00E5FF&logo=github" alt="GitHub Followers" />
-  <img src="https://komarev.com/normal-badge/?username=Muhammad-Hanzala103&color=39FF14&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-narrow.svg">
+    <img src="assets/hero.svg" width="100%" alt="Muhammad Hanzala. Android apps in Kotlin and Rust, Windows apps in C#. Below the name, one year of contributions drawn as a sound wave.">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-hanzala-47439328a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hani75384@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.fiverr.com/sellers/mr0_0hani/">
-    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" />
-  </a>
-  <a href="https://www.upwork.com/freelancers/~01dcd0859017452a7e">
-    <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
-  </a>
+  <a href="https://www.linkedin.com/in/muhammad-hanzala-47439328a/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:hani75384@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email"></a>
+  <a href="https://www.fiverr.com/sellers/mr0_0hani/"><img src="assets/link-fiverr.svg" height="38" alt="Fiverr"></a>
+  <a href="https://www.upwork.com/freelancers/~01dcd0859017452a7e"><img src="assets/link-upwork.svg" height="38" alt="Upwork"></a>
 </p>
 
----
+I study computer science at the Institute of Space Technology in Islamabad (KICSIT) and work as a freelancer. I like software that runs on your own device, works offline, shows no ads and says openly what it cannot do yet.
 
-## 🌌 ABOUT THE ARCHITECT
+**[Projects](#projects)** · **[Downloads](#download-and-try)** · **[Inside the apps](#inside-the-apps)** · **[Tools](#tools-and-where-i-used-them)** · **[The year](#the-year)** · **[More work](#more-work)** · **[Work with me](#work-with-me)**
 
-> **"Where robust logic meets high-end aesthetics."**
-
-I am a **Computer Science Undergraduate (6th Semester)** at the **Institute of Space Technology (IST), Islamabad**, specializing in **Native Android Development (Java / MVVM)**, **Human-Computer Interaction (HCI)**, and **Creative Visual Design**. 
-
-As a **Self-Employed Freelancer**, I turn complex software architectures into intuitive user experiences and automate workflows to supercharge efficiency.
-
-* 🎓 **Academic Base:** IST, Islamabad — Focus on Advanced Android, DBMS, and HCI.
-* 🤖 **Automation Mindset:** Leveraging Python and n8n to automate the mundane.
-* 🎨 **Creative Dimension:** Custom UI/UX, Blender 3D modeling, and high-fidelity video production.
-
----
-
-## 🏆 GITHUB TROPHIES
+## Projects
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Muhammad-Hanzala103&theme=radical&no-bg=true&column=7" alt="Hanzala's GitHub Trophies" width="100%" />
+  <a href="https://github.com/Muhammad-Hanzala103/hamrah"><img src="assets/card-hamrah.svg" width="49%" alt="Hamrah: prayer times, Quran, hadith and family groups for Android"></a>
+  <a href="https://github.com/Muhammad-Hanzala103/sadaa"><img src="assets/card-sadaa.svg" width="49%" alt="Sadaa: a sound recorder for Android with studio filters"></a>
+  <a href="https://github.com/Muhammad-Hanzala103/AlphaCam"><img src="assets/card-alphacam.svg" width="49%" alt="AlphaCam: an Android phone as webcam and microphone for a Windows PC"></a>
+  <a href="https://github.com/Muhammad-Hanzala103/University-Library-Management-system"><img src="assets/card-library.svg" width="49%" alt="Ilm o Kutub: library management for Windows"></a>
+  <a href="https://github.com/Muhammad-Hanzala103/ai-agent-rules"><img src="assets/card-rules.svg" width="49%" alt="AI Agent Rules: one file that teaches coding agents to push safely"></a>
+  <a href="https://github.com/Muhammad-Hanzala103/sabz-plants"><img src="assets/card-sabz.svg" width="49%" alt="Sabz Plants: an online plant shop in React"></a>
 </p>
 
----
+## Download and try
 
-## 🛠️ THE COGNITIVE ARSENAL
+These links always lead to the newest release.
 
-### 💻 **Development & Languages**
-```yaml
-Languages:  [ Java, Python, C++, SQL, JavaScript, TypeScript, C#, PHP ]
-Mobile:     [ Android SDK, XML Layouts, Room DB, Retrofit, Firebase Suite ]
-Design:     [ MVVM Architecture, Clean Architecture, OOP, HCI Principles ]
-```
-<p align="left">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
+| Project | What you get | Needs | Get it |
+|---|---|---|---|
+| **Hamrah** | Prayer times, Quran, hadith, fasting and family groups in four languages | Android 8.0+ | [Hamrah.apk](https://github.com/Muhammad-Hanzala103/hamrah/releases/latest/download/Hamrah.apk) |
+| **Sadaa** | Sound recorder with 13 filters, an editor and a recycle bin | Android 8.0+ | [Sadaa.apk](https://github.com/Muhammad-Hanzala103/sadaa/releases/latest/download/Sadaa.apk) |
+| **AlphaCam** | Phone as webcam and microphone, over Wi-Fi or USB | Android 8.0+ and Windows 10 or 11 | [Phone](https://github.com/Muhammad-Hanzala103/AlphaCam/releases/latest/download/AlphaCam.apk) · [PC](https://github.com/Muhammad-Hanzala103/AlphaCam/releases/latest/download/AlphaCamWindows.zip) |
+| **AI Agent Rules** | One Markdown file for Claude Code, Codex, Cursor, Gemini CLI and others | Git, GitHub CLI, Node.js | [AGENT-RULES.md](https://github.com/Muhammad-Hanzala103/ai-agent-rules/releases/latest/download/AGENT-RULES.md) |
+| **Sabz Plants** | Plant shop with search, cart and receipt | A browser | [Sabz-Plants.zip](https://github.com/Muhammad-Hanzala103/sabz-plants/releases/latest/download/Sabz-Plants.zip) |
 
-### 🎨 **Creative Suite & Automation**
-```yaml
-Creative:   [ Adobe Photoshop, After Effects, Premiere Pro, Blender, Figma ]
-Automation: [ n8n Automation, Python Web Scrapers, Cron Jobs ]
-Web Stack:  [ HTML5, CSS3, MERN Stack (Learning) ]
-```
-<p align="left">
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" />
-</p>
+If one of them is useful to you, a star on its repository helps other people find it. Something broken? Open an issue there.
 
----
-
-## ⚡ FEATURED MISSIONS (PROJECTS)
+## Inside the apps
 
 <details open>
-<summary><b>📱 MOBILE MISSIONS</b></summary>
+<summary><b>Sadaa</b>: how sound becomes a small file</summary>
 <br>
 
-### 🟢 **Smart Campus Navigation & Safety Assistant**
-> A dual-platform system for indoor/outdoor navigation and student safety.
-* **Tech:** Java, Android SDK, XML, Firebase Realtime DB, Google Maps API, Leaflet.js.
-* **Core:** Features interactive map routing, offline navigation fallbacks, and a one-tap SOS emergency alert system.
+Kotlin does what belongs to Android, Rust does what belongs to sound. On a Xiaomi 12T the Rust engine handles *Auto* mode 51 times faster than real time on one core, and three hours of speech take about 20 MB.
 
-### 🟢 **Smart Study Companion**
-> A high-productivity student hub featuring task scheduling and offline database synchronization.
-* **Tech:** Java, XML, MVVM, Room Database, SQLite.
-* **Core:** Implements local caching, background sync, and MVVM architecture for reactive UI updates.
+```mermaid
+flowchart LR
+  Mic[Microphone] --> Service[Kotlin recording service]
+  Service -->|48 kHz float| Filters[Rust filters]
+  Filters --> Opus[libopus]
+  Opus --> Ogg[Rust Ogg writer]
+  Ogg -->|a page every second| File[(.opus file)]
+  File --> Player[Player]
+  File --> Editor[Lossless editor]
+```
+
+A recording is written to storage while it runs. If the phone dies in the middle, Sadaa repairs the file at the next start.
 
 </details>
 
 <details>
-<summary><b>🤖 AI & SaaS PROJECTS</b></summary>
+<summary><b>Hamrah</b>: how family records stay private</summary>
 <br>
 
-### 🔵 **Vision Forge AI PRO**
-> An advanced image-generation and manipulation workspace utilizing state-of-the-art generative AI APIs.
-* **Tech:** TypeScript, React, Node.js, Express, TailwindCSS.
-* **Core:** Real-time asset pipeline, secure API proxying, and responsive, fluid workspace UI.
+Everything except groups and synchronisation works without an account. Records that leave the phone are sealed first with X25519, HKDF and AES-256-GCM, so the server can store them but not read them.
 
-### 🔵 **Cheesy Burger SaaS Voice Agent**
-> A SaaS platform implementing high-fidelity conversational voice agents.
-* **Tech:** PHP, Python, WebSockets, OpenAI TTS/STT APIs.
-* **Core:** Ultra-low latency voice feedback loops, user subscription plans, and conversation analytics dashboard.
+```mermaid
+flowchart LR
+  UI[Compose pages and widgets] --> Repo[Repositories]
+  Repo --> Room[(Room database)]
+  Repo --> Core[Rust core: prayer times, search, encryption]
+  Room --> Sync[Sync engine]
+  Sync --> Core
+  Sync <-->|sealed records| Server[(Supabase Postgres)]
+  Server <-->|sealed records| Other[Phone of a family member]
+```
+
+Groups see what they achieved together and never a ranking of who prayed most.
 
 </details>
 
 <details>
-<summary><b>🏢 SYSTEM ARCHITECTURES</b></summary>
+<summary><b>AlphaCam</b>: how a phone turns into a webcam</summary>
 <br>
 
-### 🟣 **University Library Management System**
-> Desktop management system automating cataloging, book circulation, and transaction tracking.
-* **Tech:** C#, .NET, Microsoft SQL Server, Entity Framework.
-* **Core:** Features role-based access control, automatic fine computation, and rich analytical reports.
+The phone captures and encodes. The PC decodes, applies filters and offers the result to OBS and other apps as a camera and a microphone. No cloud account is involved.
 
-### 🟣 **Digital Health Portal**
-> A user-centered patient monitoring dashboard designed with advanced accessibility standards.
-* **Tech:** Figma, UI/UX Prototyping, Usability Testing.
-* **Core:** Features high-contrast modes, scalable layouts, and responsive health telemetry visualizations.
+```mermaid
+flowchart LR
+  Cam[Camera2] --> AVC[H.264 encoder]
+  Voice[Phone microphone] --> Audio[Opus encoder]
+  AVC --> Link[Paired TLS link]
+  Audio --> Link
+  Link --> Rx[Windows receiver in C#]
+  Rx --> Video[Rust video filters]
+  Rx --> Sound[Rust audio processing]
+  Video --> VCam[AlphaCam camera]
+  Sound --> VMic[AlphaCam Mic]
+```
+
+Four languages share the work: Kotlin on the phone, C# for the Windows interface, C++ for the DirectShow devices, and Rust for the processing on both sides.
 
 </details>
 
----
-
-## 📊 ANALYTICS CORE
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muhammad-Hanzala103&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=00E5FF&text_color=a9b1d6" height="170" alt="Hanzala's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Hanzala103&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF&text_color=a9b1d6" height="170" alt="Hanzala's Top Languages" />
-</div>
-
+<details>
+<summary><b>Ilm o Kutub</b>: how a library survives a bad day</summary>
 <br>
 
+A .NET 8 WPF application in six projects, built with two fellow students for our visual programming course. Backups use SQLite's own online backup, are checked with SHA-256 and an integrity check, and a restore is staged so that a failed one rolls back.
+
+```mermaid
+flowchart LR
+  WPF[WPF and MVVM] --> Services[Services: circulation, fines, clearance]
+  Services --> EF[EF Core]
+  EF --> DB[(SQLite)]
+  Services --> Reports[17 reports: CSV, Excel, PDF]
+  DB --> Backup[Verified backup]
+  Backup --> Restore[Staged restore with rollback]
+```
+
+It has 475 automated tests, each with a temporary database of its own.
+
+</details>
+
+## Tools, and where I used them
+
+| Area | Tools | Used in |
+|---|---|---|
+| **Android** | Kotlin, Jetpack Compose, Room, WorkManager, Glance, Camera2 | Hamrah, Sadaa, AlphaCam |
+| **Android, earlier work** | Java, XML layouts, Firebase, Google Maps | Smart Campus |
+| **Audio, video, encryption** | Rust, Opus, Media Foundation, DirectShow, C++ | Sadaa, AlphaCam, Hamrah |
+| **Windows** | C#, .NET, WPF, Windows Forms, EF Core, SQLite | Ilm o Kutub, AlphaCam, Hostel Management |
+| **Web** | TypeScript, React, Next.js, Vite, Tailwind CSS, Node.js | PharmaNotes, Sabz Plants, AI Chatbot Builder |
+| **AI** | FastAPI, YOLO, retrieval with ChromaDB, ONNX Runtime | VisionForge AI Pro, AI Chatbot Builder, AlphaCam |
+| **Data** | PostgreSQL, Supabase, MongoDB, SQL Server | Hamrah, AI Chatbot Builder, Open Ended Lab |
+| **Automation and design** | Python, n8n, Figma, Blender, Photoshop, After Effects, Premiere Pro | Freelance and personal work |
+
+## The year
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Muhammad-Hanzala103&theme=react-dark&bg_color=0d1117&color=00E5FF&line=00E5FF&point=ffffff&area=true&hide_border=true" width="100%" alt="Hanzala's Contribution Graph" />
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/year-light-narrow.svg">
+    <source media="(max-width: 600px)" srcset="assets/year-dark-narrow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/year-light.svg">
+    <img src="assets/year-dark.svg" width="100%" alt="Contributions, active days, longest run and best day of the last twelve months, with a calendar">
+  </picture>
 </p>
-
----
-
-## 📡 ESTABLISH CONNECTION
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-hanzala-47439328a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hani75384@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail" alt="Email" />
-  </a>
-  <a href="https://www.fiverr.com/sellers/mr0_0hani/">
-    <img src="https://img.shields.io/badge/Fiverr-Hire_Me-green?style=for-the-badge&logo=fiverr" alt="Fiverr" />
-  </a>
-  <a href="https://www.upwork.com/freelancers/~01dcd0859017452a7e">
-    <img src="https://img.shields.io/badge/Upwork-Apply_Now-green?style=for-the-badge&logo=upwork" alt="Upwork" />
-  </a>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/languages-light-narrow.svg">
+    <source media="(max-width: 600px)" srcset="assets/languages-dark-narrow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+    <img src="assets/languages-dark.svg" width="100%" alt="Programming languages by share of code in the public repositories">
+  </picture>
 </p>
 
----
+Language shares count bytes of code in my public repositories, without forks and without HTML, CSS and notebooks.
 
-<p align="center">
-  <img src="./banner.svg" width="100" />
-</p>
-<p align="center" style="font-family: 'Share Tech Mono', monospace; color: #00E5FF;">
-  // TERMINAL SESSION CLOSED. GODSPEED, DEVELOPER.
-</p>
+## More work
+
+| Repository | What it is | Built with |
+|---|---|---|
+| [PharmaNotes](https://github.com/Muhammad-Hanzala103/PharmaNotes) | Study platform for pharmacy students in Pakistan: notes, flashcards, question practice and timed mock exams | Next.js, TypeScript |
+| [VisionForge AI Pro](https://github.com/Muhammad-Hanzala103/Vision-Forge-AI-PRO) | Object detection and tracking for webcam, video and images, with a dashboard | FastAPI, YOLO, React |
+| [AI Chatbot Builder](https://github.com/Muhammad-Hanzala103/ai-chatbot-builder) | Turns uploaded documents into a support chatbot that can be embedded in a website | React, Express, MongoDB, ChromaDB |
+| [Smart Campus](https://github.com/Muhammad-Hanzala103/Smart_Campus_Navigation_Safety_Assistant-Mobile-App-) | Campus navigation, incident reports and a one-tap SOS | Java, Android |
+| [Hostel Management](https://github.com/Muhammad-Hanzala103/Hostel-Management-System-) | Students, rooms, payments, visitors and leave, in a console app with a web dashboard | C#, .NET 10 |
+| [Subway Surfing Game](https://github.com/Muhammad-Hanzala103/Subway-Surfing-Game) | Endless runner in 3D with daily challenges and a shop | Python, PyOpenGL |
+
+## Work with me
+
+I take on Android apps, Windows desktop tools, web apps and workflow automation. Tell me what the software should do and who will use it.
+
+- **Freelance projects:** [Fiverr](https://www.fiverr.com/sellers/mr0_0hani/) or [Upwork](https://www.upwork.com/freelancers/~01dcd0859017452a7e)
+- **Jobs and internships:** [LinkedIn](https://www.linkedin.com/in/muhammad-hanzala-47439328a/)
+- **Anything else:** [hani75384@gmail.com](mailto:hani75384@gmail.com)
+
+<details>
+<summary><b>How this page works</b></summary>
+<br>
+
+Every picture here is an SVG drawn by [one script](scripts/build.mjs) without any dependency. A [workflow](.github/workflows/refresh.yml) runs it once a day and commits the pictures only when they changed. Nothing depends on an outside statistics service, so nothing breaks when one goes offline.
+
+```mermaid
+flowchart LR
+  Clock[Every day] --> Action[GitHub Actions]
+  Action -->|GraphQL| Data[Contributions and languages]
+  Data --> Script[build.mjs]
+  Fonts[Fonts and screenshots] --> Script
+  Script --> Pictures[SVG pictures]
+  Pictures --> Page[This page]
+```
+
+To draw them yourself you need Node.js 20 or newer and a GitHub token in `GITHUB_TOKEN`:
+
+```sh
+node scripts/build.mjs
+```
+
+Animations stop when your system asks for less motion. The fonts are [Fraunces](https://github.com/undercasetype/Fraunces) and [Figtree](https://github.com/erikdkennedy/figtree), both under the [SIL Open Font License](scripts/fonts).
+
+</details>
