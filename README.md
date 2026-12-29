@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-narrow.svg">
-    <img src="assets/hero.svg" width="100%" alt="Muhammad Hanzala. All 20 public repositories circle the name as planets.">
+    <source media="(max-width: 600px)" srcset="assets/planets-narrow.svg">
+    <img src="assets/planets.svg" width="100%" alt="Muhammad Hanzala. All 20 public repositories circle the name as planets.">
   </picture>
 </p>
 
@@ -188,8 +188,8 @@ Shares count bytes of code in my own public repositories, without HTML, CSS and 
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/year-narrow.svg">
-    <img src="assets/year.svg" width="100%" alt="One year of contributions as a city. Each day is a building, taller for more contributions.">
+    <source media="(max-width: 600px)" srcset="assets/city-narrow.svg">
+    <img src="assets/city.svg" width="100%" alt="One year of contributions as a city. Each day is a building, taller for more contributions.">
   </picture>
 </p>
 

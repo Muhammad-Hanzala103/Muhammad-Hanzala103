@@ -288,8 +288,8 @@ const own = list.filter((r) => !r.isFork);
 
 // Everything is drawn before anything is written, so a failure leaves the old pictures in place.
 const files = {
-  hero: hero(sizes, false), 'hero-narrow': hero(sizes, true),
-  year: city(days, false), 'year-narrow': city(days, true),
+  planets: hero(sizes, false), 'planets-narrow': hero(sizes, true),
+  city: city(days, false), 'city-narrow': city(days, true),
   tools: wall(false), 'tools-narrow': wall(true),
   languages: languages(own, false), 'languages-narrow': languages(own, true),
   'link-linkedin': button('LinkedIn', '#0a66c2', '#ffffff'),
