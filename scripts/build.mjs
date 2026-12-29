@@ -165,8 +165,10 @@ function year(days, theme, narrow) {
   // A month that has almost no room before the next one goes without a label.
   labels.filter(([x], i) => !labels[i + 1] || labels[i + 1][0] - x > 50)
     .forEach(([x, m]) => { body += text(x, top - 14, narrow ? 24 : 20, 't', T.soft, m); });
-  const H = Math.round(top + 7 * step + pad - 8);
-  return svg(W, H, 'Contributions on GitHub in the last twelve months, refreshed every day', '', `<rect width="${W}" height="${H}" rx="20" fill="${T.bg}"/>${body}`);
+  const foot = top + 7 * step + (narrow ? 34 : 30);
+  body += text(W - pad, foot, narrow ? 24 : 20, 't', T.soft, `Counted on ${day(days.at(-1).date)} ${days.at(-1).date.slice(0, 4)}`, 'text-anchor="end"');
+  const H = Math.round(foot + (narrow ? 30 : 34));
+  return svg(W, H, 'Contributions on GitHub in the last twelve months', '', `<rect width="${W}" height="${H}" rx="20" fill="${T.bg}"/>${body}`);
 }
 
 function languages(repos, theme, narrow) {
@@ -202,7 +204,7 @@ function languages(repos, theme, narrow) {
       + text(W - pad, y + 25, narrow ? 24 : 22, 't', T.soft, `${p < 1 ? 'under 1' : Math.round(p)}%, ${used[name]} ${used[name] === 1 ? 'project' : 'projects'}`, 'text-anchor="end"');
   });
   const H = top + rows.length * rh + (narrow ? 20 : 26);
-  return svg(W, H, 'Programming languages by size of code in public repositories, refreshed every day', css, `<rect width="${W}" height="${H}" rx="20" fill="${T.bg}"/>${body}`);
+  return svg(W, H, 'Programming languages by size of code in public repositories', css, `<rect width="${W}" height="${H}" rx="20" fill="${T.bg}"/>${body}`);
 }
 
 // ---------- project cards, 800 x 520 ----------

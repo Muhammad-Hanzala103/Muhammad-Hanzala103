@@ -185,11 +185,11 @@ I take on Android apps, Windows desktop tools, web apps and workflow automation.
 <summary><b>How this page works</b></summary>
 <br>
 
-Every picture here is an SVG drawn by [one script](scripts/build.mjs) without any dependency. A [workflow](.github/workflows/refresh.yml) runs it once a day and commits the pictures only when they changed. Nothing depends on an outside statistics service, so nothing breaks when one goes offline.
+Every picture here is an SVG drawn by [one script](scripts/build.mjs) without any dependency. A [workflow](.github/workflows/refresh.yml) redraws them from fresh numbers and commits them when they changed; the calendar shows the day it was counted. Nothing depends on an outside statistics service, so nothing breaks when one goes offline.
 
 ```mermaid
 flowchart LR
-  Clock[Every day] --> Action[GitHub Actions]
+  Clock[Schedule] --> Action[GitHub Actions]
   Action -->|GraphQL| Data[Contributions and languages]
   Data --> Script[build.mjs]
   Fonts[Fonts and screenshots] --> Script
